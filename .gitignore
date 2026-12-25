@@ -1,0 +1,64 @@
+# Machine-specific configuration (contains the local Android SDK path).
+local.properties
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Build output
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+lint-results*.html
+lint-results*.xml
+lint-results*.txt
+
+# Kotlin
+.kotlin/
+
+# Signing material and secrets
+*.jks
+*.keystore
+keystore.properties
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Environment files
+.env
+.env.*
+.env.example
+!.env.example
+
+# Additional signing material and service credentials
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.der
+*.bks
+*.mobileprovision
+signing.properties
+release-keystore.properties
+google-services.json
+GoogleService-Info.plist
+
+# Local profiling, logs, and navigation artifacts
+*.hprof
+*.log
+.navigation/

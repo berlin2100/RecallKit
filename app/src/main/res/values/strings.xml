@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">RecallKit</string>
+    <string name="home_headline">Study smarter. Remember longer.</string>
+    <string name="home_message">Your local study space is ready. Create decks, add flashcards, and study anytime — no account or internet needed.</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="retry">Retry</string>
+    <string name="saving">Saving…</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_deck_title_required">Title cannot be empty.</string>
+    <string name="error_question_required">Question cannot be empty.</string>
+    <string name="error_answer_required">Answer cannot be empty.</string>
+    <string name="error_invalid_deck">This deck is no longer valid.</string>
+    <string name="error_invalid_card">This card is no longer valid.</string>
+    <string name="error_invalid_rating">Choose a valid rating.</string>
+    <string name="error_invalid_review_state">This review schedule is invalid.</string>
+    <string name="error_invalid_history_limit">Review history limit must be positive.</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_browse_decks">Browse decks</string>
+    <string name="dashboard_new_deck">New deck</string>
+    <string name="dashboard_decks_label">Decks</string>
+    <string name="dashboard_cards_label">Cards</string>
+    <string name="dashboard_recent_title">Recent decks</string>
+    <string name="dashboard_empty_title">No decks yet</string>
+    <string name="dashboard_empty_message">Create your first deck to start building flashcards.</string>
+    <string name="dashboard_create_first_deck">Create a deck</string>
+    <string name="error_load_dashboard">Couldn’t load your study overview.</string>
+    <string name="loading_dashboard">Loading overview…</string>
+    <string name="dashboard_review_title">Spaced review</string>
+    <string name="dashboard_due_label">Due today</string>
+    <string name="dashboard_upcoming_label">Scheduled later</string>
+    <string name="dashboard_start_review">Start review</string>
+    <string name="dashboard_review_queue">Review queue</string>
+    <string name="dashboard_review_history">Review history</string>
+    <string name="dashboard_no_due_title">No cards due</string>
+    <string name="dashboard_no_due_message">You’re all caught up. Cards will appear here when it’s time to review them.</string>
+    <string name="dashboard_hero_badge">Offline • Private</string>
+    <string name="dashboard_progress_title">Learning progress</string>
+    <plurals name="dashboard_progress_summary">
+        <item quantity="one">%1$d of %2$d card up to date</item>
+        <item quantity="other">%1$d of %2$d cards up to date</item>
+    </plurals>
+    <string name="dashboard_progress_empty">Add cards to start tracking your progress.</string>
+    <string name="dashboard_progress_percent">%1$d%%</string>
+    <string name="dashboard_quick_actions_title">Quick actions</string>
+    <string name="dashboard_review_due_prompt">Review now to keep your memory strong.</string>
+    <string name="dashboard_all_caught_up_badge">All caught up</string>
+    <string name="dashboard_review_ready_badge">Review now</string>
+
+    <!-- Deck list -->
+    <string name="decks_title">Decks</string>
+    <string name="back_cd">Back</string>
+    <string name="new_deck">New deck</string>
+    <string name="decks_empty_title">No decks yet</string>
+    <string name="decks_empty_message">Create a deck to organize your flashcards.</string>
+    <string name="decks_empty_action">Create your first deck</string>
+    <string name="edit_deck">Edit deck</string>
+    <string name="delete_deck">Delete deck</string>
+    <string name="edit_named_deck_cd">Edit deck %1$s</string>
+    <string name="delete_named_deck_cd">Delete deck %1$s</string>
+    <string name="deck_dialog_new_title">New deck</string>
+    <string name="deck_dialog_edit_title">Edit deck</string>
+    <string name="deck_title_label">Title</string>
+    <string name="deck_title_placeholder">e.g. Biology basics</string>
+    <string name="deck_description_label">Description (optional)</string>
+    <string name="deck_description_placeholder">What is this deck about?</string>
+    <string name="delete_deck_confirm_title">Delete deck?</string>
+    <string name="delete_deck_confirm_message">“%1$s” and all of its cards will be permanently deleted. This cannot be undone.</string>
+    <string name="error_load_decks">Couldn’t load decks.</string>
+    <string name="error_delete_deck">Couldn’t delete the deck. Please try again.</string>
+    <string name="error_save_deck">Couldn’t save the deck. Please try again.</string>
+    <string name="loading_decks">Loading decks…</string>
+    <string name="loading_deck">Loading deck…</string>
+
+    <plurals name="card_count">
+        <item quantity="one">%d card</item>
+        <item quantity="other">%d cards</item>
+    </plurals>
+
+    <!-- Deck details -->
+    <string name="deck_details_fallback_title">Deck</string>
+    <string name="more_options_cd">More options</string>
+    <string name="study">Study</string>
+    <string name="add_card">Add card</string>
+    <string name="deck_no_cards_title">No cards yet</string>
+    <string name="deck_no_cards_message">Add a card to this deck to start studying.</string>
+    <string name="add_first_card">Add your first card</string>
+    <string name="deck_missing_title">Deck not found</string>
+    <string name="deck_missing_message">This deck may have been deleted.</string>
+    <string name="back_to_decks">Back to decks</string>
+    <string name="error_load_deck">Couldn’t load this deck.</string>
+    <string name="edit_named_card_cd">Edit card: %1$s</string>
+    <string name="delete_named_card_cd">Delete card: %1$s</string>
+    <string name="delete_card_confirm_title">Delete card?</string>
+    <string name="delete_card_confirm_message">This card will be permanently deleted. This cannot be undone.</string>
+    <string name="cards_heading">Cards</string>
+
+    <!-- Flashcard editor -->
+    <string name="editor_new_title">New card</string>
+    <string name="editor_edit_title">Edit card</string>
+    <string name="question_label">Question</string>
+    <string name="question_placeholder">Write the question or prompt</string>
+    <string name="answer_label">Answer</string>
+    <string name="answer_placeholder">Write the answer</string>
+    <string name="save_card">Save card</string>
+    <string name="loading_card">Loading card…</string>
+    <string name="error_load_card">Couldn’t load this card.</string>
+    <string name="card_missing_title">Card not found</string>
+    <string name="card_missing_message">This card may have been deleted.</string>
+    <string name="error_save_card">Couldn’t save the card. Please try again.</string>
+    <string name="saving_card">Saving…</string>
+
+    <!-- Flashcard study -->
+    <string name="study_fallback_title">Study</string>
+    <string name="study_progress">Card %1$d of %2$d</string>
+    <string name="study_question_label">Question</string>
+    <string name="study_answer_label">Answer</string>
+    <string name="study_show_answer">Show answer</string>
+    <string name="study_hide_answer">Hide answer</string>
+    <string name="study_reveal_cd">Reveal or hide the answer</string>
+    <string name="study_answer_hint">Think of the answer, then reveal it.</string>
+    <string name="study_previous">Previous</string>
+    <string name="study_next">Next</string>
+    <string name="study_finish">Done</string>
+    <string name="study_empty_title">This deck is empty</string>
+    <string name="study_empty_message">Add a card to this deck before you start studying.</string>
+    <string name="study_add_card">Add a card</string>
+    <string name="study_back_to_deck">Back to deck</string>
+    <string name="error_load_study">Couldn’t load study cards.</string>
+    <string name="loading_study">Loading study cards…</string>
+
+    <!-- Review queue -->
+    <string name="review_queue_title">Review queue</string>
+    <string name="review_queue_loading">Loading review queue…</string>
+    <string name="review_queue_error">Couldn’t load the review queue.</string>
+    <string name="review_queue_empty_title">All caught up</string>
+    <string name="review_queue_empty_message">No cards are due for review right now.</string>
+    <string name="review_queue_start">Start review</string>
+    <string name="review_back_dashboard">Back to dashboard</string>
+    <string name="review_deck_label">Deck: %1$s</string>
+    <string name="review_due_date">Due %1$s</string>
+    <string name="review_view_history">Review history</string>
+
+    <plurals name="review_due_count">
+        <item quantity="one">%d card due</item>
+        <item quantity="other">%d cards due</item>
+    </plurals>
+
+    <plurals name="review_upcoming_count">
+        <item quantity="one">%d card scheduled later</item>
+        <item quantity="other">%d cards scheduled later</item>
+    </plurals>
+
+    <!-- Review session -->
+    <string name="review_session_title">Review</string>
+    <string name="review_progress">Card %1$d of %2$d</string>
+    <string name="review_loading">Loading review cards…</string>
+    <string name="review_error_load">Couldn’t load cards for review.</string>
+    <string name="review_question_label">Question</string>
+    <string name="review_answer_label">Answer</string>
+    <string name="review_show_answer">Show answer</string>
+    <string name="review_answer_hint">Think of the answer, then reveal it.</string>
+    <string name="review_rating_prompt">How well did you remember?</string>
+    <string name="review_rating_again">Again</string>
+    <string name="review_rating_hard">Hard</string>
+    <string name="review_rating_good">Good</string>
+    <string name="review_rating_easy">Easy</string>
+    <string name="review_saving">Saving…</string>
+    <string name="review_error_save">Couldn’t save your review. Please try again.</string>
+    <string name="review_complete_title">Review complete</string>
+    <string name="review_done">Back to dashboard</string>
+    <string name="review_no_due_title">No cards due</string>
+    <string name="review_no_due_message">You’re all caught up. Check back later for cards scheduled for review.</string>
+
+    <plurals name="review_completed_count">
+        <item quantity="one">You reviewed %d card.</item>
+        <item quantity="other">You reviewed %d cards.</item>
+    </plurals>
+
+    <!-- Review history -->
+    <string name="review_history_title">Review history</string>
+    <string name="review_history_loading">Loading review history…</string>
+    <string name="review_history_error">Couldn’t load review history.</string>
+    <string name="review_history_empty_title">No reviews yet</string>
+    <string name="review_history_empty_message">Reviewed cards will appear here with your rating and scheduling changes.</string>
+    <string name="review_history_reviewed_at">Reviewed %1$s</string>
+    <string name="review_history_intervals">Previous interval: %1$s • Next interval: %2$s</string>
+    <string name="review_rating_unknown">Unknown rating</string>
+    <string name="review_history_recent_title">Recent reviews</string>
+
+    <plurals name="review_history_count">
+        <item quantity="one">%d review</item>
+        <item quantity="other">%d reviews</item>
+    </plurals>
+
+    <plurals name="review_interval_days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+
+    <!-- Documents -->
+    <string name="documents_title">Documents</string>
+    <string name="documents_library_heading">Your library</string>
+    <string name="documents_empty_title">No documents yet</string>
+    <string name="documents_empty_message">Import a PDF to start reading.</string>
+    <string name="documents_empty_action">Import PDF</string>
+    <string name="documents_import">Import PDF</string>
+    <string name="documents_importing">Importing…</string>
+    <string name="documents_loading">Loading documents…</string>
+    <string name="documents_error_load">Couldn’t load documents.</string>
+    <string name="documents_import_success">Imported %1$s</string>
+    <string name="documents_import_duplicate">Already imported: %1$s</string>
+    <string name="documents_import_error_type">Unsupported file type. Please select a PDF.</string>
+    <string name="documents_import_error_invalid">Invalid or corrupted PDF file.</string>
+    <string name="documents_import_error_empty">The selected file is empty.</string>
+    <string name="documents_import_error_large">File is too large (max 100 MB).</string>
+    <string name="documents_import_error_unreadable">Couldn’t read the selected file.</string>
+    <string name="documents_import_error_storage">Couldn’t save the file. Please try again.</string>
+    <string name="documents_error_delete">Couldn’t delete the document. Please try again.</string>
+    <string name="delete_document_confirm_title">Delete document?</string>
+    <string name="delete_document_confirm_message">“%1$s” and its PDF file will be permanently deleted. This cannot be undone.</string>
+    <string name="delete_named_document_cd">Delete document %1$s</string>
+    <string name="documents_imported_on">Imported %1$s</string>
+    <string name="documents_not_started">Not started</string>
+    <string name="documents_reading_position">Page %1$d of %2$d</string>
+
+    <plurals name="document_count">
+        <item quantity="one">%d document</item>
+        <item quantity="other">%d documents</item>
+    </plurals>
+
+    <string name="documents_size_bytes">%1$d B</string>
+    <string name="documents_size_kb">%1$s KB</string>
+    <string name="documents_size_mb">%1$s MB</string>
+
+    <!-- PDF Reader -->
+    <string name="reader_title">PDF Reader</string>
+    <string name="reader_loading">Loading document…</string>
+    <string name="reader_no_pages">This document has no pages.</string>
+    <string name="reader_page_of">Page %1$d of %2$d</string>
+    <string name="reader_previous">Previous</string>
+    <string name="reader_next">Next</string>
+    <string name="reader_page_cd">Page %d</string>
+    <string name="reader_page_error">Couldn’t render page %1$d</string>
+
+    <string name="reader_error_not_found_title">Document not found</string>
+    <string name="reader_error_not_found_message">This document may have been deleted.</string>
+    <string name="reader_error_file_missing_title">File missing</string>
+    <string name="reader_error_file_missing_message">The PDF file for this document couldn’t be found.</string>
+    <string name="reader_error_invalid_title">Invalid PDF</string>
+    <string name="reader_error_invalid_message">This PDF couldn’t be opened. It may be corrupted or password-protected.</string>
+    <string name="reader_error_load_title">Couldn’t load document</string>
+    <string name="reader_error_load_message">An unexpected error occurred while opening the document.</string>
+
+    <!-- New validation errors for Phase 3 -->
+    <string name="error_invalid_document">This document is no longer valid.</string>
+    <string name="error_invalid_page_index">Page index must be zero or greater.</string>
+    <string name="error_invalid_page_count">Page count must be positive.</string>
+
+    <string name="dashboard_documents">Documents</string>
+
+    <!-- Phase 4 validation errors -->
+    <string name="error_invalid_question_count">Question count must be positive.</string>
+    <string name="error_insufficient_quiz_cards">There aren’t enough eligible cards to build a quiz.</string>
+    <string name="error_invalid_quiz_submission">This quiz submission is invalid.</string>
+    <string name="error_invalid_quiz_option">Choose a valid answer option.</string>
+    <string name="percent_format">%1$d%%</string>
+
+    <!-- Quiz Center -->
+    <string name="quiz_center_title">Quiz Center</string>
+    <string name="quiz_center_intro_title">Test your memory</string>
+    <string name="quiz_center_intro_message">Answer multiple-choice questions built from your flashcards. Everything stays on your device.</string>
+    <string name="quiz_center_history">Quiz history</string>
+    <string name="quiz_center_statistics">Statistics</string>
+    <string name="quiz_center_choose_deck">Choose a deck</string>
+    <string name="quiz_center_selected_badge">Selected</string>
+    <string name="quiz_center_loading">Loading quiz decks…</string>
+    <string name="quiz_center_error">Couldn’t load quiz decks.</string>
+    <string name="quiz_center_empty_title">No decks to quiz yet</string>
+    <string name="quiz_center_empty_message">Create a deck with flashcards to start a quiz.</string>
+    <string name="quiz_center_back_dashboard">Back to dashboard</string>
+    <plurals name="quiz_deck_ready_count">
+        <item quantity="one">Ready for %d question</item>
+        <item quantity="other">Ready for up to %d questions</item>
+    </plurals>
+    <plurals name="quiz_eligible_questions">
+        <item quantity="one">%d eligible question</item>
+        <item quantity="other">%d eligible questions</item>
+    </plurals>
+    <string name="quiz_ineligible_no_questions">Add cards with both a question and an answer.</string>
+    <string name="quiz_ineligible_few_answers">Needs at least 4 different answers to build choices (currently %1$d).</string>
+    <string name="quiz_center_question_count_title">Number of questions</string>
+    <string name="quiz_center_question_count_hint">Choose between 1 and %1$d.</string>
+    <string name="quiz_center_question_count_value">%1$d of %2$d</string>
+    <string name="quiz_center_decrease_questions_cd">Decrease question count</string>
+    <string name="quiz_center_increase_questions_cd">Increase question count</string>
+    <string name="quiz_center_start">Start quiz</string>
+    <string name="quiz_center_select_deck_prompt">Select a deck to choose how many questions to answer.</string>
+    <string name="quiz_center_not_ready_message">This deck needs more eligible content before a quiz can start.</string>
+
+    <!-- Quiz session -->
+    <string name="quiz_session_title">Quiz</string>
+    <string name="quiz_generating">Preparing your quiz…</string>
+    <string name="quiz_load_failed">Couldn’t prepare the quiz. Please try again.</string>
+    <string name="quiz_error_deck_missing_title">Deck not found</string>
+    <string name="quiz_error_deck_missing_message">This deck may have been deleted.</string>
+    <string name="quiz_error_insufficient_title">Not enough quiz content</string>
+    <string name="quiz_error_insufficient_message">This deck needs at least one complete card and four different answers to create a quiz.</string>
+    <string name="quiz_error_invalid_title">Quiz unavailable</string>
+    <string name="quiz_error_invalid_message">This quiz request isn’t valid. Go back and choose a deck again.</string>
+    <string name="quiz_back_to_center">Back to Quiz Center</string>
+    <string name="quiz_progress">Question %1$d of %2$d</string>
+    <string name="quiz_question_label">Question</string>
+    <string name="quiz_answer_status_correct">Correct</string>
+    <string name="quiz_answer_status_incorrect">Incorrect</string>
+    <string name="quiz_option_correct_badge">Correct answer</string>
+    <string name="quiz_option_selected_correct_badge">Your answer • Correct</string>
+    <string name="quiz_option_selected_wrong_badge">Your answer • Incorrect</string>
+    <string name="quiz_feedback_correct_title">Correct!</string>
+    <string name="quiz_feedback_correct_message">Nice work — keep going.</string>
+    <string name="quiz_feedback_incorrect_title">Not quite</string>
+    <string name="quiz_correct_answer">Correct answer: %1$s</string>
+    <string name="quiz_your_answer">Your answer: %1$s</string>
+    <string name="quiz_next">Next question</string>
+    <string name="quiz_finish">Finish quiz</string>
+    <string name="quiz_saving">Saving your result…</string>
+    <string name="quiz_save_failed">Couldn’t save your quiz result. Please try again.</string>
+    <string name="quiz_retry_save">Retry save</string>
+    <string name="quiz_result_score_label">Score</string>
+    <string name="quiz_result_saved">Saved to quiz history.</string>
+    <string name="quiz_summary_correct_label">Correct</string>
+    <string name="quiz_summary_incorrect_label">Incorrect</string>
+    <string name="quiz_summary_questions_label">Questions</string>
+    <string name="quiz_restart">Restart quiz</string>
+    <string name="quiz_result_view_history">View quiz history</string>
+    <string name="quiz_result_back_center">Back to Quiz Center</string>
+
+    <!-- Quiz history -->
+    <string name="quiz_history_title">Quiz history</string>
+    <string name="quiz_history_loading">Loading quiz history…</string>
+    <string name="quiz_history_error">Couldn’t load quiz history.</string>
+    <string name="quiz_history_empty_title">No quiz attempts yet</string>
+    <string name="quiz_history_empty_message">Completed quizzes will appear here with your score and answers.</string>
+    <string name="quiz_history_recent_title">Recent attempts</string>
+    <string name="quiz_history_completed_at">Completed %1$s</string>
+    <string name="quiz_history_score">Score: %1$d%%</string>
+    <plurals name="quiz_history_count">
+        <item quantity="one">%d attempt</item>
+        <item quantity="other">%d attempts</item>
+    </plurals>
+
+    <!-- Quiz attempt detail -->
+    <string name="quiz_attempt_title">Quiz attempt</string>
+    <string name="quiz_attempt_loading">Loading attempt…</string>
+    <string name="quiz_attempt_error">Couldn’t load this quiz attempt.</string>
+    <string name="quiz_attempt_missing_title">Attempt not found</string>
+    <string name="quiz_attempt_missing_message">This quiz attempt may have been removed.</string>
+    <string name="quiz_attempt_questions_heading">Questions and answers</string>
+    <string name="quiz_question_number">Question %1$d</string>
+    <string name="quiz_attempt_back_history">Back to quiz history</string>
+
+    <!-- Learning statistics -->
+    <string name="statistics_title">Learning statistics</string>
+    <string name="statistics_loading">Loading statistics…</string>
+    <string name="statistics_error">Couldn’t load learning statistics.</string>
+    <string name="statistics_review_events_label">Reviews</string>
+    <string name="statistics_quiz_attempts_label">Quizzes</string>
+    <string name="statistics_accuracy_title">Quiz accuracy</string>
+    <string name="statistics_accuracy_empty">Complete a quiz to see your accuracy.</string>
+    <string name="statistics_accuracy_summary">Correct answers: %1$d • Incorrect answers: %2$d</string>
+    <plurals name="statistics_answered_questions">
+        <item quantity="one">%d quiz answer recorded</item>
+        <item quantity="other">%d quiz answers recorded</item>
+    </plurals>
+    <string name="statistics_recent_title">Recent activity</string>
+    <string name="statistics_recent_empty">Your reviews and quiz attempts will appear here.</string>
+    <string name="statistics_activity_review_title">Reviewed: %1$s</string>
+    <string name="statistics_activity_quiz_title">Quiz completed • %1$s</string>
+    <plurals name="statistics_activity_quiz_score">
+        <item quantity="one">Score %1$d%% (%2$d of %3$d correct)</item>
+        <item quantity="other">Score %1$d%% (%2$d of %3$d correct)</item>
+    </plurals>
+
+    <!-- Dashboard quiz summary -->
+    <string name="dashboard_quiz_title">Quiz Center</string>
+    <string name="dashboard_quiz_no_attempts">No quiz attempts yet</string>
+    <string name="dashboard_quiz_prompt">Test your memory with multiple-choice questions built from your flashcards.</string>
+    <string name="dashboard_quiz_open">Open Quiz Center</string>
+    <string name="dashboard_quiz_accuracy">Overall accuracy: %1$d%%</string>
+    <plurals name="dashboard_quiz_attempts">
+        <item quantity="one">%d quiz attempt</item>
+        <item quantity="other">%d quiz attempts</item>
+    </plurals>
+
+    <!-- Settings & Backup/Restore -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_loading">Loading settings…</string>
+    <string name="settings_error_load">Couldn’t load settings.</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_description">Choose the app language. Layout direction follows the selected language.</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_persian">فارسی</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_theme_description">Choose how RecallKit looks. System follows your device setting.</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_backup_section_title">Backup &amp; restore</string>
+    <string name="settings_backup_title">Create backup</string>
+    <string name="settings_backup_description">Creates an offline .rkbak file with all decks, flashcards, review history, PDF documents, quiz attempts, and settings.</string>
+    <string name="settings_backup_button">Create backup file</string>
+    <string name="settings_backup_working">Creating backup…</string>
+    <string name="settings_restore_title">Restore backup</string>
+    <string name="settings_restore_description">Choose a .rkbak backup file. You can review its summary and must confirm before any current data is replaced.</string>
+    <string name="settings_restore_button">Choose backup file</string>
+    <string name="settings_restore_validating">Validating backup…</string>
+    <string name="settings_restore_working">Restoring data…</string>
+    <string name="settings_about_title">About</string>
+    <string name="settings_version_label">Version %1$s</string>
+    <string name="settings_status_dismiss">Dismiss</string>
+    <string name="settings_backup_success_title">Backup created</string>
+    <string name="settings_backup_success_message" tools:ignore="PluralsCandidate">Saved %1$s with %2$d decks, %3$d flashcards, %4$d PDFs, and %5$d quiz attempts.</string>
+    <string name="settings_backup_failed_title">Backup failed</string>
+    <string name="settings_restore_rejected_title">Backup rejected</string>
+    <string name="settings_restore_success_title">Restore complete</string>
+    <string name="settings_restore_success_message" tools:ignore="PluralsCandidate">Restored %1$d decks, %2$d flashcards, %3$d review events, %4$d PDFs, and %5$d quiz attempts.</string>
+    <string name="settings_restore_failed_title">Restore failed</string>
+    <string name="settings_setting_failed_title">Setting not saved</string>
+    <string name="settings_update_failed">Couldn’t save this setting. Please try again.</string>
+    <string name="settings_restore_confirm_title">Replace current data?</string>
+    <string name="settings_restore_confirm_message">Restoring replaces all current decks, flashcards, review history, PDF documents, quiz history, and settings with the contents of this backup. Nothing changes until you confirm. If restore fails, your current data is preserved.</string>
+    <string name="settings_restore_confirm_summary" tools:ignore="PluralsCandidate">Backup from app version %1$s: %2$d decks, %3$d flashcards, %4$d review events, %5$d PDFs (%6$s), and %7$d quiz attempts.</string>
+    <string name="settings_restore_confirm_action">Replace data</string>
+    <string name="settings_restore_cancel_action">Cancel</string>
+    <string name="settings_offline_note">Backups are created offline and only saved where you choose. RecallKit does not request storage or internet permissions.</string>
+    <string name="settings_error_backup_unreadable_target">Couldn’t open the selected backup location.</string>
+    <string name="settings_error_backup_database">Couldn’t read app data for the backup.</string>
+    <string name="settings_error_backup_missing_pdf">A PDF file is missing, so the backup was not created.</string>
+    <string name="settings_error_backup_corrupted_pdf">A stored PDF failed validation, so the backup was not created.</string>
+    <string name="settings_error_backup_metadata">Some stored data failed validation, so the backup was not created.</string>
+    <string name="settings_error_backup_write_failed">Couldn’t write the backup file. Check free space and try again.</string>
+    <string name="settings_error_restore_unreadable">Couldn’t open the selected backup file.</string>
+    <string name="settings_error_restore_invalid_format">This file is not a valid RecallKit backup.</string>
+    <string name="settings_error_restore_unsupported_version">This backup version is not supported by this app version.</string>
+    <string name="settings_error_restore_corrupted">The backup file is corrupted or incomplete.</string>
+    <string name="settings_error_restore_invalid_content">The backup contains invalid or inconsistent data.</string>
+    <string name="settings_error_restore_path_traversal">The backup contains an unsafe file path and was rejected.</string>
+    <string name="settings_error_restore_missing_pdf">The backup is missing one or more PDF files.</string>
+    <string name="settings_error_restore_pdf_mismatch">A PDF file failed integrity verification.</string>
+    <string name="settings_error_restore_invalid_pdf">A file in the backup is not a valid PDF.</string>
+    <string name="settings_error_restore_storage">Couldn’t use app storage to prepare the restore.</string>
+    <string name="settings_error_restore_not_prepared">This restore session has expired. Choose the backup file again.</string>
+    <string name="settings_error_restore_apply_failed">Restore failed and your existing data was preserved.</string>
+
+    <!-- Search & organization -->
+    <string name="search_title">Search</string>
+    <string name="search_open_cd">Search library</string>
+    <string name="search_placeholder">Search decks, questions, and answers</string>
+    <string name="search_in_deck_subtitle">Searching in %1$s</string>
+    <string name="search_clear_cd">Clear search</string>
+    <string name="search_loading">Searching…</string>
+    <string name="search_error">Couldn’t search your library.</string>
+    <string name="search_idle_title">Find anything fast</string>
+    <string name="search_idle_message">Search deck titles, questions, and answers across your library.</string>
+    <string name="search_empty_title">No matches found</string>
+    <string name="search_empty_message">Try a different word or check the spelling.</string>
+    <string name="search_decks_heading">Decks</string>
+    <string name="search_cards_heading">Flashcards</string>
+    <string name="search_result_type_deck">Deck</string>
+    <string name="search_result_type_question">Question match</string>
+    <string name="search_result_type_answer">Answer match</string>
+    <string name="search_result_type_question_answer">Question &amp; answer match</string>
+    <plurals name="search_result_count">
+        <item quantity="one">%d result</item>
+        <item quantity="other">%d results</item>
+    </plurals>
+    <string name="sort_direction_cd">Sort direction: %1$s</string>
+    <string name="sort_ascending">Ascending</string>
+    <string name="sort_descending">Descending</string>
+    <string name="deck_sort_alphabetical">Alphabetical</string>
+    <string name="deck_sort_creation_date">Creation date</string>
+    <string name="deck_sort_card_count">Card count</string>
+    <string name="deck_sort_updated_date">Recently updated</string>
+    <string name="card_sort_creation_order">Creation order</string>
+    <string name="card_sort_question_alphabetical">Question (A–Z)</string>
+    <string name="card_sort_next_review_date">Next review date</string>
+    <string name="filter_all">All</string>
+    <string name="filter_due">Due</string>
+    <string name="filter_upcoming">Upcoming</string>
+    <string name="filter_no_review_history">No review history</string>
+    <string name="cards_filtered_empty_title">No cards match this filter</string>
+    <string name="cards_filtered_empty_message">Try another filter to see more cards in this deck.</string>
+    <string name="cards_filtered_empty_action">Show all cards</string>
+
+</resources>

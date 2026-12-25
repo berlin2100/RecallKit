@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">RecallKit</string>
+    <string name="home_headline">هوشمندانه‌تر مطالعه کن، ماندگارتر به یاد بسپار.</string>
+    <string name="home_message">فضای مطالعهٔ محلی شما آماده است. دسته‌ها را بسازید، کارت‌ها را اضافه کنید و هر زمان بدون حساب کاربری یا اینترنت مطالعه کنید.</string>
+
+    <!-- Common -->
+    <string name="back">بازگشت</string>
+    <string name="cancel">لغو</string>
+    <string name="save">ذخیره</string>
+    <string name="delete">حذف</string>
+    <string name="retry">تلاش دوباره</string>
+    <string name="saving">در حال ذخیره…</string>
+    <string name="error_generic">مشکلی پیش آمد. لطفاً دوباره تلاش کنید.</string>
+    <string name="error_deck_title_required">عنوان نمی‌تواند خالی باشد.</string>
+    <string name="error_question_required">سؤال نمی‌تواند خالی باشد.</string>
+    <string name="error_answer_required">پاسخ نمی‌تواند خالی باشد.</string>
+    <string name="error_invalid_deck">این دسته دیگر معتبر نیست.</string>
+    <string name="error_invalid_card">این کارت دیگر معتبر نیست.</string>
+    <string name="error_invalid_rating">یک امتیاز معتبر انتخاب کنید.</string>
+    <string name="error_invalid_review_state">وضعیت مرور این کارت نامعتبر است.</string>
+    <string name="error_invalid_history_limit">محدودیت تاریخچهٔ مرور باید مثبت باشد.</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_browse_decks">مرور دسته‌ها</string>
+    <string name="dashboard_new_deck">دستهٔ جدید</string>
+    <string name="dashboard_decks_label">دسته‌ها</string>
+    <string name="dashboard_cards_label">کارت‌ها</string>
+    <string name="dashboard_recent_title">دسته‌های اخیر</string>
+    <string name="dashboard_empty_title">هنوز دسته‌ای ندارید</string>
+    <string name="dashboard_empty_message">نخستین دستهٔ خود را بسازید تا ساختن فلش‌کارت را شروع کنید.</string>
+    <string name="dashboard_create_first_deck">ساختن دسته</string>
+    <string name="error_load_dashboard">بارگذاری نمای کلی مطالعه ممکن نشد.</string>
+    <string name="loading_dashboard">در حال بارگذاری نمای کلی…</string>
+    <string name="dashboard_review_title">مرور فاصله‌دار</string>
+    <string name="dashboard_due_label">امروز برای مرور</string>
+    <string name="dashboard_upcoming_label">زمان‌بندی‌شده برای بعد</string>
+    <string name="dashboard_start_review">شروع مرور</string>
+    <string name="dashboard_review_queue">صف مرور</string>
+    <string name="dashboard_review_history">تاریخچهٔ مرور</string>
+    <string name="dashboard_no_due_title">کارتی برای مرور نیست</string>
+    <string name="dashboard_no_due_message">همه‌چیز به‌روز است. کارت‌ها هنگام رسیدن زمان مرور در اینجا نمایش داده می‌شوند.</string>
+    <string name="dashboard_hero_badge">آفلاین • خصوصی</string>
+    <string name="dashboard_progress_title">پیشرفت یادگیری</string>
+    <plurals name="dashboard_progress_summary">
+        <item quantity="one">%1$d از %2$d کارت به‌روز است</item>
+        <item quantity="other">%1$d از %2$d کارت به‌روز است</item>
+    </plurals>
+    <string name="dashboard_progress_empty">برای شروع پیگیری پیشرفت، کارت اضافه کنید.</string>
+    <string name="dashboard_progress_percent">%1$d٪</string>
+    <string name="dashboard_quick_actions_title">دسترسی سریع</string>
+    <string name="dashboard_review_due_prompt">همین حالا مرور کنید تا حافظه‌تان قوی بماند.</string>
+    <string name="dashboard_all_caught_up_badge">همه‌چیز به‌روز</string>
+    <string name="dashboard_review_ready_badge">اکنون مرور کنید</string>
+
+    <!-- Deck list -->
+    <string name="decks_title">دسته‌ها</string>
+    <string name="back_cd">بازگشت</string>
+    <string name="new_deck">دستهٔ جدید</string>
+    <string name="decks_empty_title">هنوز دسته‌ای ندارید</string>
+    <string name="decks_empty_message">برای سامان‌دهی فلش‌کارت‌ها یک دسته بسازید.</string>
+    <string name="decks_empty_action">ساختن نخستین دسته</string>
+    <string name="edit_deck">ویرایش دسته</string>
+    <string name="delete_deck">حذف دسته</string>
+    <string name="edit_named_deck_cd">ویرایش دستهٔ %1$s</string>
+    <string name="delete_named_deck_cd">حذف دستهٔ %1$s</string>
+    <string name="deck_dialog_new_title">دستهٔ جدید</string>
+    <string name="deck_dialog_edit_title">ویرایش دسته</string>
+    <string name="deck_title_label">عنوان</string>
+    <string name="deck_title_placeholder">مثلاً مبانی زیست‌شناسی</string>
+    <string name="deck_description_label">توضیحات (اختیاری)</string>
+    <string name="deck_description_placeholder">این دسته دربارهٔ چیست؟</string>
+    <string name="delete_deck_confirm_title">حذف دسته؟</string>
+    <string name="delete_deck_confirm_message">«%1$s» و همهٔ کارت‌های آن برای همیشه حذف می‌شوند. این کار برگشت‌پذیر نیست.</string>
+    <string name="error_load_decks">بارگذاری دسته‌ها ممکن نشد.</string>
+    <string name="error_delete_deck">حذف دسته ممکن نشد. لطفاً دوباره تلاش کنید.</string>
+    <string name="error_save_deck">ذخیرهٔ دسته ممکن نشد. لطفاً دوباره تلاش کنید.</string>
+    <string name="loading_decks">در حال بارگذاری دسته‌ها…</string>
+    <string name="loading_deck">در حال بارگذاری دسته…</string>
+
+    <plurals name="card_count">
+        <item quantity="one">%d کارت</item>
+        <item quantity="other">%d کارت</item>
+    </plurals>
+
+    <!-- Deck details -->
+    <string name="deck_details_fallback_title">دسته</string>
+    <string name="more_options_cd">گزینه‌های بیشتر</string>
+    <string name="study">مطالعه</string>
+    <string name="add_card">افزودن کارت</string>
+    <string name="deck_no_cards_title">هنوز کارتی ندارید</string>
+    <string name="deck_no_cards_message">برای شروع مطالعه یک کارت به این دسته اضافه کنید.</string>
+    <string name="add_first_card">افزودن نخستین کارت</string>
+    <string name="deck_missing_title">دسته پیدا نشد</string>
+    <string name="deck_missing_message">ممکن است این دسته حذف شده باشد.</string>
+    <string name="back_to_decks">بازگشت به دسته‌ها</string>
+    <string name="error_load_deck">بارگذاری این دسته ممکن نشد.</string>
+    <string name="edit_named_card_cd">ویرایش کارت: %1$s</string>
+    <string name="delete_named_card_cd">حذف کارت: %1$s</string>
+    <string name="delete_card_confirm_title">حذف کارت؟</string>
+    <string name="delete_card_confirm_message">این کارت برای همیشه حذف می‌شود. این کار برگشت‌پذیر نیست.</string>
+    <string name="cards_heading">کارت‌ها</string>
+
+    <!-- Flashcard editor -->
+    <string name="editor_new_title">کارت جدید</string>
+    <string name="editor_edit_title">ویرایش کارت</string>
+    <string name="question_label">سؤال</string>
+    <string name="question_placeholder">سؤال یا عبارت را بنویسید</string>
+    <string name="answer_label">پاسخ</string>
+    <string name="answer_placeholder">پاسخ را بنویسید</string>
+    <string name="save_card">ذخیرهٔ کارت</string>
+    <string name="loading_card">در حال بارگذاری کارت…</string>
+    <string name="error_load_card">بارگذاری این کارت ممکن نشد.</string>
+    <string name="card_missing_title">کارت پیدا نشد</string>
+    <string name="card_missing_message">ممکن است این کارت حذف شده باشد.</string>
+    <string name="error_save_card">ذخیرهٔ کارت ممکن نشد. لطفاً دوباره تلاش کنید.</string>
+    <string name="saving_card">در حال ذخیره…</string>
+
+    <!-- Flashcard study -->
+    <string name="study_fallback_title">مطالعه</string>
+    <string name="study_progress">کارت %1$d از %2$d</string>
+    <string name="study_question_label">سؤال</string>
+    <string name="study_answer_label">پاسخ</string>
+    <string name="study_show_answer">نمایش پاسخ</string>
+    <string name="study_hide_answer">پنهان‌کردن پاسخ</string>
+    <string name="study_reveal_cd">نمایش یا پنهان‌کردن پاسخ</string>
+    <string name="study_answer_hint">به پاسخ فکر کنید، سپس آن را نمایش دهید.</string>
+    <string name="study_previous">قبلی</string>
+    <string name="study_next">بعدی</string>
+    <string name="study_finish">پایان</string>
+    <string name="study_empty_title">این دسته خالی است</string>
+    <string name="study_empty_message">پیش از شروع مطالعه یک کارت به این دسته اضافه کنید.</string>
+    <string name="study_add_card">افزودن کارت</string>
+    <string name="study_back_to_deck">بازگشت به دسته</string>
+    <string name="error_load_study">بارگذاری کارت‌های مطالعه ممکن نشد.</string>
+    <string name="loading_study">در حال بارگذاری کارت‌های مطالعه…</string>
+
+    <!-- Review queue -->
+    <string name="review_queue_title">صف مرور</string>
+    <string name="review_queue_loading">در حال بارگذاری صف مرور…</string>
+    <string name="review_queue_error">بارگذاری صف مرور ممکن نشد.</string>
+    <string name="review_queue_empty_title">همه‌چیز به‌روز است</string>
+    <string name="review_queue_empty_message">در حال حاضر کارتی برای مرور سررسید نشده است.</string>
+    <string name="review_queue_start">شروع مرور</string>
+    <string name="review_back_dashboard">بازگشت به داشبورد</string>
+    <string name="review_deck_label">دسته: %1$s</string>
+    <string name="review_due_date">سررسید: %1$s</string>
+    <string name="review_view_history">تاریخچهٔ مرور</string>
+
+    <plurals name="review_due_count">
+        <item quantity="one">%d کارت سررسیدشده</item>
+        <item quantity="other">%d کارت سررسیدشده</item>
+    </plurals>
+
+    <plurals name="review_upcoming_count">
+        <item quantity="one">%d کارت زمان‌بندی‌شده برای بعد</item>
+        <item quantity="other">%d کارت زمان‌بندی‌شده برای بعد</item>
+    </plurals>
+
+    <!-- Review session -->
+    <string name="review_session_title">مرور</string>
+    <string name="review_progress">کارت %1$d از %2$d</string>
+    <string name="review_loading">در حال بارگذاری کارت‌های مرور…</string>
+    <string name="review_error_load">بارگذاری کارت‌های مرور ممکن نشد.</string>
+    <string name="review_question_label">سؤال</string>
+    <string name="review_answer_label">پاسخ</string>
+    <string name="review_show_answer">نمایش پاسخ</string>
+    <string name="review_answer_hint">به پاسخ فکر کنید، سپس آن را نمایش دهید.</string>
+    <string name="review_rating_prompt">چقدر خوب به یاد آوردید؟</string>
+    <string name="review_rating_again">دوباره</string>
+    <string name="review_rating_hard">سخت</string>
+    <string name="review_rating_good">خوب</string>
+    <string name="review_rating_easy">آسان</string>
+    <string name="review_saving">در حال ذخیره…</string>
+    <string name="review_error_save">ذخیرهٔ مرور ممکن نشد. لطفاً دوباره تلاش کنید.</string>
+    <string name="review_complete_title">مرور کامل شد</string>
+    <string name="review_done">بازگشت به داشبورد</string>
+    <string name="review_no_due_title">کارتی برای مرور نیست</string>
+    <string name="review_no_due_message">همه‌چیز به‌روز است. بعداً برای کارت‌های زمان‌بندی‌شده دوباره سر بزنید.</string>
+
+    <plurals name="review_completed_count">
+        <item quantity="one">%d کارت را مرور کردید.</item>
+        <item quantity="other">%d کارت را مرور کردید.</item>
+    </plurals>
+
+    <!-- Review history -->
+    <string name="review_history_title">تاریخچهٔ مرور</string>
+    <string name="review_history_loading">در حال بارگذاری تاریخچهٔ مرور…</string>
+    <string name="review_history_error">بارگذاری تاریخچهٔ مرور ممکن نشد.</string>
+    <string name="review_history_empty_title">هنوز مروری ثبت نشده</string>
+    <string name="review_history_empty_message">کارت‌های مرورشده همراه با امتیاز و تغییرات زمان‌بندی در اینجا نمایش داده می‌شوند.</string>
+    <string name="review_history_reviewed_at">مرورشده در %1$s</string>
+    <string name="review_history_intervals">فاصلهٔ قبلی: %1$s • فاصلهٔ بعدی: %2$s</string>
+    <string name="review_rating_unknown">امتیاز نامشخص</string>
+    <string name="review_history_recent_title">مرورهای اخیر</string>
+
+    <plurals name="review_history_count">
+        <item quantity="one">%d مرور</item>
+        <item quantity="other">%d مرور</item>
+    </plurals>
+
+    <plurals name="review_interval_days">
+        <item quantity="one">%d روز</item>
+        <item quantity="other">%d روز</item>
+    </plurals>
+
+    <!-- Documents -->
+    <string name="documents_title">اسناد</string>
+    <string name="documents_library_heading">کتابخانه شما</string>
+    <string name="documents_empty_title">هنوز سندی وجود ندارد</string>
+    <string name="documents_empty_message">یک فایل PDF وارد کنید تا مطالعه را آغاز کنید.</string>
+    <string name="documents_empty_action">وارد کردن PDF</string>
+    <string name="documents_import">وارد کردن PDF</string>
+    <string name="documents_importing">در حال وارد کردن…</string>
+    <string name="documents_loading">در حال بارگذاری اسناد…</string>
+    <string name="documents_error_load">بارگذاری اسناد ممکن نشد.</string>
+    <string name="documents_import_success">%1$s وارد شد</string>
+    <string name="documents_import_duplicate">پیش‌تر وارد شده: %1$s</string>
+    <string name="documents_import_error_type">نوع فایل پشتیبانی نمی‌شود. لطفاً یک PDF انتخاب کنید.</string>
+    <string name="documents_import_error_invalid">فایل PDF نامعتبر یا خراب است.</string>
+    <string name="documents_import_error_empty">فایل انتخاب‌شده خالی است.</string>
+    <string name="documents_import_error_large">فایل بسیار بزرگ است (حداکثر ۱۰۰ مگابایت).</string>
+    <string name="documents_import_error_unreadable">خواندن فایل انتخاب‌شده ممکن نشد.</string>
+    <string name="documents_import_error_storage">ذخیرهٔ فایل ممکن نشد. لطفاً دوباره تلاش کنید.</string>
+    <string name="documents_error_delete">حذف سند ممکن نشد. لطفاً دوباره تلاش کنید.</string>
+    <string name="delete_document_confirm_title">حذف سند؟</string>
+    <string name="delete_document_confirm_message">«%1$s» و فایل PDF آن برای همیشه حذف می‌شوند. این کار برگشت‌پذیر نیست.</string>
+    <string name="delete_named_document_cd">حذف سند %1$s</string>
+    <string name="documents_imported_on">وارد شده در %1$s</string>
+    <string name="documents_not_started">آغاز نشده</string>
+    <string name="documents_reading_position">صفحه %1$d از %2$d</string>
+
+    <plurals name="document_count">
+        <item quantity="one">%d سند</item>
+        <item quantity="other">%d سند</item>
+    </plurals>
+
+    <string name="documents_size_bytes">%1$d بایت</string>
+    <string name="documents_size_kb">%1$s کیلوبایت</string>
+    <string name="documents_size_mb">%1$s مگابایت</string>
+
+    <!-- PDF Reader -->
+    <string name="reader_title">خوانندهٔ PDF</string>
+    <string name="reader_loading">در حال بارگذاری سند…</string>
+    <string name="reader_no_pages">این سند صفحه‌ای ندارد.</string>
+    <string name="reader_page_of">صفحه %1$d از %2$d</string>
+    <string name="reader_previous">قبلی</string>
+    <string name="reader_next">بعدی</string>
+    <string name="reader_page_cd">صفحه %d</string>
+    <string name="reader_page_error">نمایش صفحه %1$d ممکن نشد</string>
+
+    <string name="reader_error_not_found_title">سند پیدا نشد</string>
+    <string name="reader_error_not_found_message">ممکن است این سند حذف شده باشد.</string>
+    <string name="reader_error_file_missing_title">فایل وجود ندارد</string>
+    <string name="reader_error_file_missing_message">فایل PDF این سند یافت نشد.</string>
+    <string name="reader_error_invalid_title">PDF نامعتبر</string>
+    <string name="reader_error_invalid_message">این PDF باز نمی‌شود. ممکن است خراب یا محافظت‌شده با رمز باشد.</string>
+    <string name="reader_error_load_title">بارگذاری سند ممکن نشد</string>
+    <string name="reader_error_load_message">خطای پیش‌بینی‌نشده‌ای هنگام باز کردن سند رخ داد.</string>
+
+    <!-- New validation errors for Phase 3 -->
+    <string name="error_invalid_document">این سند دیگر معتبر نیست.</string>
+    <string name="error_invalid_page_index">شمارهٔ صفحه باید صفر یا بیشتر باشد.</string>
+    <string name="error_invalid_page_count">تعداد صفحات باید مثبت باشد.</string>
+
+    <string name="dashboard_documents">اسناد</string>
+
+    <!-- Phase 4 validation errors -->
+    <string name="error_invalid_question_count">تعداد سؤال باید مثبت باشد.</string>
+    <string name="error_insufficient_quiz_cards">کارت‌های کافی برای ساختن آزمون وجود ندارد.</string>
+    <string name="error_invalid_quiz_submission">ارسال آزمون نامعتبر است.</string>
+    <string name="error_invalid_quiz_option">گزینهٔ انتخاب‌شده معتبر نیست.</string>
+    <string name="percent_format">%1$d٪</string>
+
+    <!-- Quiz Center -->
+    <string name="quiz_center_title">مرکز آزمون</string>
+    <string name="quiz_center_intro_title">حافظه‌تان را بسنجید</string>
+    <string name="quiz_center_intro_message">به پرسش‌های چندگزینه‌ای ساخته‌شده از فلش‌کارت‌هایتان پاسخ دهید. همه‌چیز روی دستگاه شما می‌ماند.</string>
+    <string name="quiz_center_history">تاریخچهٔ آزمون‌ها</string>
+    <string name="quiz_center_statistics">آمار</string>
+    <string name="quiz_center_choose_deck">یک دسته انتخاب کنید</string>
+    <string name="quiz_center_selected_badge">انتخاب‌شده</string>
+    <string name="quiz_center_loading">در حال بارگذاری دسته‌های آزمون…</string>
+    <string name="quiz_center_error">بارگذاری دسته‌های آزمون ممکن نشد.</string>
+    <string name="quiz_center_empty_title">هنوز دسته‌ای برای آزمون نیست</string>
+    <string name="quiz_center_empty_message">برای شروع آزمون یک دسته با فلش‌کارت بسازید.</string>
+    <string name="quiz_center_back_dashboard">بازگشت به داشبورد</string>
+    <plurals name="quiz_deck_ready_count">
+        <item quantity="one">آماده برای %d سؤال</item>
+        <item quantity="other">آماده برای حداکثر %d سؤال</item>
+    </plurals>
+    <plurals name="quiz_eligible_questions">
+        <item quantity="one">%d سؤال واجد شرایط</item>
+        <item quantity="other">%d سؤال واجد شرایط</item>
+    </plurals>
+    <string name="quiz_ineligible_no_questions">کارت‌هایی با سؤال و پاسخ کامل اضافه کنید.</string>
+    <string name="quiz_ineligible_few_answers">برای ساختن گزینه‌ها به دست‌کم ۴ پاسخ متفاوت نیاز است (اکنون %1$d).</string>
+    <string name="quiz_center_question_count_title">تعداد سؤال‌ها</string>
+    <string name="quiz_center_question_count_hint">بین ۱ تا %1$d انتخاب کنید.</string>
+    <string name="quiz_center_question_count_value">%1$d از %2$d</string>
+    <string name="quiz_center_decrease_questions_cd">کاهش تعداد سؤال</string>
+    <string name="quiz_center_increase_questions_cd">افزایش تعداد سؤال</string>
+    <string name="quiz_center_start">شروع آزمون</string>
+    <string name="quiz_center_select_deck_prompt">برای انتخاب تعداد سؤال‌ها یک دسته را انتخاب کنید.</string>
+    <string name="quiz_center_not_ready_message">این دسته هنوز محتوای کافی برای شروع آزمون ندارد.</string>
+
+    <!-- Quiz session -->
+    <string name="quiz_session_title">آزمون</string>
+    <string name="quiz_generating">در حال آماده‌سازی آزمون…</string>
+    <string name="quiz_load_failed">آماده‌سازی آزمون ممکن نشد. لطفاً دوباره تلاش کنید.</string>
+    <string name="quiz_error_deck_missing_title">دسته پیدا نشد</string>
+    <string name="quiz_error_deck_missing_message">ممکن است این دسته حذف شده باشد.</string>
+    <string name="quiz_error_insufficient_title">محتوای کافی برای آزمون نیست</string>
+    <string name="quiz_error_insufficient_message">این دسته به دست‌کم یک کارت کامل و چهار پاسخ متفاوت نیاز دارد.</string>
+    <string name="quiz_error_invalid_title">آزمون در دسترس نیست</string>
+    <string name="quiz_error_invalid_message">درخواست آزمون معتبر نیست. بازگردید و دوباره یک دسته انتخاب کنید.</string>
+    <string name="quiz_back_to_center">بازگشت به مرکز آزمون</string>
+    <string name="quiz_progress">سؤال %1$d از %2$d</string>
+    <string name="quiz_question_label">سؤال</string>
+    <string name="quiz_answer_status_correct">درست</string>
+    <string name="quiz_answer_status_incorrect">نادرست</string>
+    <string name="quiz_option_correct_badge">پاسخ درست</string>
+    <string name="quiz_option_selected_correct_badge">پاسخ شما • درست</string>
+    <string name="quiz_option_selected_wrong_badge">پاسخ شما • نادرست</string>
+    <string name="quiz_feedback_correct_title">درست است!</string>
+    <string name="quiz_feedback_correct_message">عالی بود — ادامه دهید.</string>
+    <string name="quiz_feedback_incorrect_title">کمی خطا داشت</string>
+    <string name="quiz_correct_answer">پاسخ درست: %1$s</string>
+    <string name="quiz_your_answer">پاسخ شما: %1$s</string>
+    <string name="quiz_next">سؤال بعدی</string>
+    <string name="quiz_finish">پایان آزمون</string>
+    <string name="quiz_saving">در حال ذخیرهٔ نتیجه…</string>
+    <string name="quiz_save_failed">ذخیرهٔ نتیجهٔ آزمون ممکن نشد. لطفاً دوباره تلاش کنید.</string>
+    <string name="quiz_retry_save">تلاش دوباره برای ذخیره</string>
+    <string name="quiz_result_score_label">نمره</string>
+    <string name="quiz_result_saved">در تاریخچهٔ آزمون‌ها ذخیره شد.</string>
+    <string name="quiz_summary_correct_label">درست</string>
+    <string name="quiz_summary_incorrect_label">نادرست</string>
+    <string name="quiz_summary_questions_label">سؤال‌ها</string>
+    <string name="quiz_restart">آغاز دوبارهٔ آزمون</string>
+    <string name="quiz_result_view_history">مشاهدهٔ تاریخچهٔ آزمون‌ها</string>
+    <string name="quiz_result_back_center">بازگشت به مرکز آزمون</string>
+
+    <!-- Quiz history -->
+    <string name="quiz_history_title">تاریخچهٔ آزمون‌ها</string>
+    <string name="quiz_history_loading">در حال بارگذاری تاریخچهٔ آزمون‌ها…</string>
+    <string name="quiz_history_error">بارگذاری تاریخچهٔ آزمون‌ها ممکن نشد.</string>
+    <string name="quiz_history_empty_title">هنوز آزمونی انجام نشده</string>
+    <string name="quiz_history_empty_message">آزمون‌های کامل‌شده همراه با نمره و پاسخ‌ها در اینجا نمایش داده می‌شوند.</string>
+    <string name="quiz_history_recent_title">آزمون‌های اخیر</string>
+    <string name="quiz_history_completed_at">تکمیل‌شده در %1$s</string>
+    <string name="quiz_history_score">نمره: %1$d٪</string>
+    <plurals name="quiz_history_count">
+        <item quantity="one">%d آزمون</item>
+        <item quantity="other">%d آزمون</item>
+    </plurals>
+
+    <!-- Quiz attempt detail -->
+    <string name="quiz_attempt_title">جزئیات آزمون</string>
+    <string name="quiz_attempt_loading">در حال بارگذاری آزمون…</string>
+    <string name="quiz_attempt_error">بارگذاری این آزمون ممکن نشد.</string>
+    <string name="quiz_attempt_missing_title">آزمون پیدا نشد</string>
+    <string name="quiz_attempt_missing_message">ممکن است این آزمون حذف شده باشد.</string>
+    <string name="quiz_attempt_questions_heading">پرسش‌ها و پاسخ‌ها</string>
+    <string name="quiz_question_number">سؤال %1$d</string>
+    <string name="quiz_attempt_back_history">بازگشت به تاریخچهٔ آزمون‌ها</string>
+
+    <!-- Learning statistics -->
+    <string name="statistics_title">آمار یادگیری</string>
+    <string name="statistics_loading">در حال بارگذاری آمار…</string>
+    <string name="statistics_error">بارگذاری آمار یادگیری ممکن نشد.</string>
+    <string name="statistics_review_events_label">مرورها</string>
+    <string name="statistics_quiz_attempts_label">آزمون‌ها</string>
+    <string name="statistics_accuracy_title">دقت آزمون</string>
+    <string name="statistics_accuracy_empty">برای دیدن دقت خود یک آزمون کامل کنید.</string>
+    <string name="statistics_accuracy_summary">پاسخ‌های درست: %1$d • پاسخ‌های نادرست: %2$d</string>
+    <plurals name="statistics_answered_questions">
+        <item quantity="one">%d پاسخ آزمون ثبت شده</item>
+        <item quantity="other">%d پاسخ آزمون ثبت شده</item>
+    </plurals>
+    <string name="statistics_recent_title">فعالیت‌های اخیر</string>
+    <string name="statistics_recent_empty">مرورها و آزمون‌های شما در اینجا نمایش داده می‌شوند.</string>
+    <string name="statistics_activity_review_title">مرورشده: %1$s</string>
+    <string name="statistics_activity_quiz_title">آزمون تکمیل‌شده • %1$s</string>
+    <plurals name="statistics_activity_quiz_score">
+        <item quantity="one">نمره %1$d٪ (%2$d از %3$d درست)</item>
+        <item quantity="other">نمره %1$d٪ (%2$d از %3$d درست)</item>
+    </plurals>
+
+    <!-- Dashboard quiz summary -->
+    <string name="dashboard_quiz_title">مرکز آزمون</string>
+    <string name="dashboard_quiz_no_attempts">هنوز آزمونی انجام نشده</string>
+    <string name="dashboard_quiz_prompt">با پرسش‌های چندگزینه‌ای ساخته‌شده از فلش‌کارت‌ها حافظه‌تان را بسنجید.</string>
+    <string name="dashboard_quiz_open">باز کردن مرکز آزمون</string>
+    <string name="dashboard_quiz_accuracy">دقت کلی: %1$d٪</string>
+    <plurals name="dashboard_quiz_attempts">
+        <item quantity="one">%d آزمون</item>
+        <item quantity="other">%d آزمون</item>
+    </plurals>
+
+    <!-- تنظیمات و پشتیبان‌گیری/بازگردانی -->
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_loading">در حال بارگذاری تنظیمات…</string>
+    <string name="settings_error_load">بارگذاری تنظیمات ممکن نشد.</string>
+    <string name="settings_language_title">زبان</string>
+    <string name="settings_language_description">زبان برنامه را انتخاب کنید. جهت چیدمان با زبان انتخاب‌شده تنظیم می‌شود.</string>
+    <string name="settings_language_english">انگلیسی</string>
+    <string name="settings_language_persian">فارسی</string>
+    <string name="settings_theme_title">پوسته</string>
+    <string name="settings_theme_description">ظاهر RecallKit را انتخاب کنید. حالت سامانه از تنظیمات دستگاه پیروی می‌کند.</string>
+    <string name="settings_theme_system">سامانه</string>
+    <string name="settings_theme_light">روشن</string>
+    <string name="settings_theme_dark">تیره</string>
+    <string name="settings_backup_section_title">پشتیبان‌گیری و بازگردانی</string>
+    <string name="settings_backup_title">ساخت پشتیبان</string>
+    <string name="settings_backup_description">یک پروندهٔ آفلاین با پسوند rkbak شامل همهٔ دسته‌ها، فلش‌کارت‌ها، تاریخچهٔ مرور، پرونده‌های PDF، آزمون‌ها و تنظیمات می‌سازد.</string>
+    <string name="settings_backup_button">ساخت پروندهٔ پشتیبان</string>
+    <string name="settings_backup_working">در حال ساخت پشتیبان…</string>
+    <string name="settings_restore_title">بازگردانی پشتیبان</string>
+    <string name="settings_restore_description">یک پروندهٔ پشتیبان با پسوند rkbak انتخاب کنید. می‌توانید خلاصهٔ آن را ببینید و پیش از جایگزینی داده‌های فعلی باید تأیید کنید.</string>
+    <string name="settings_restore_button">انتخاب پروندهٔ پشتیبان</string>
+    <string name="settings_restore_validating">در حال اعتبارسنجی پشتیبان…</string>
+    <string name="settings_restore_working">در حال بازگردانی داده‌ها…</string>
+    <string name="settings_about_title">درباره</string>
+    <string name="settings_version_label">نسخهٔ %1$s</string>
+    <string name="settings_status_dismiss">بستن</string>
+    <string name="settings_backup_success_title">پشتیبان ساخته شد</string>
+    <string name="settings_backup_success_message" tools:ignore="PluralsCandidate">%1$s ذخیره شد با %2$d دسته، %3$d فلش‌کارت، %4$d پروندهٔ PDF و %5$d آزمون.</string>
+    <string name="settings_backup_failed_title">ساخت پشتیبان ناموفق بود</string>
+    <string name="settings_restore_rejected_title">پشتیبان پذیرفته نشد</string>
+    <string name="settings_restore_success_title">بازگردانی کامل شد</string>
+    <string name="settings_restore_success_message" tools:ignore="PluralsCandidate">%1$d دسته، %2$d فلش‌کارت، %3$d رویداد مرور، %4$d پروندهٔ PDF و %5$d آزمون بازگردانی شد.</string>
+    <string name="settings_restore_failed_title">بازگردانی ناموفق بود</string>
+    <string name="settings_setting_failed_title">تنظیم ذخیره نشد</string>
+    <string name="settings_update_failed">ذخیرهٔ این تنظیم ممکن نشد. دوباره تلاش کنید.</string>
+    <string name="settings_restore_confirm_title">داده‌های فعلی جایگزین شوند؟</string>
+    <string name="settings_restore_confirm_message">بازگردانی، همهٔ دسته‌ها، فلش‌کارت‌ها، تاریخچهٔ مرور، پرونده‌های PDF، تاریخچهٔ آزمون‌ها و تنظیمات فعلی را با محتوای این پشتیبان جایگزین می‌کند. تا زمان تأیید چیزی تغییر نمی‌کند. اگر بازگردانی ناموفق باشد، داده‌های فعلی شما حفظ می‌شوند.</string>
+    <string name="settings_restore_confirm_summary" tools:ignore="PluralsCandidate">پشتیبان نسخهٔ برنامه %1$s: %2$d دسته، %3$d فلش‌کارت، %4$d رویداد مرور، %5$d پروندهٔ PDF (%6$s) و %7$d آزمون.</string>
+    <string name="settings_restore_confirm_action">جایگزینی داده‌ها</string>
+    <string name="settings_restore_cancel_action">انصراف</string>
+    <string name="settings_offline_note">پشتیبان‌ها به‌صورت آفلاین ساخته می‌شوند و فقط در مکانی که انتخاب می‌کنید ذخیره می‌شوند. RecallKit مجوز ذخیره‌سازی یا اینترنت درخواست نمی‌کند.</string>
+    <string name="settings_error_backup_unreadable_target">مکان انتخاب‌شده برای پشتیبان باز نشد.</string>
+    <string name="settings_error_backup_database">خواندن داده‌های برنامه برای پشتیبان ممکن نشد.</string>
+    <string name="settings_error_backup_missing_pdf">یک پروندهٔ PDF وجود ندارد، بنابراین پشتیبان ساخته نشد.</string>
+    <string name="settings_error_backup_corrupted_pdf">اعتبارسنجی یک PDF ذخیره‌شده ناموفق بود، بنابراین پشتیبان ساخته نشد.</string>
+    <string name="settings_error_backup_metadata">اعتبارسنجی بخشی از داده‌های ذخیره‌شده ناموفق بود، بنابراین پشتیبان ساخته نشد.</string>
+    <string name="settings_error_backup_write_failed">نوشتن پروندهٔ پشتیبان ممکن نشد. فضای خالی را بررسی کنید و دوباره تلاش کنید.</string>
+    <string name="settings_error_restore_unreadable">پروندهٔ پشتیبان انتخاب‌شده باز نشد.</string>
+    <string name="settings_error_restore_invalid_format">این پرونده پشتیبان معتبر RecallKit نیست.</string>
+    <string name="settings_error_restore_unsupported_version">این نسخهٔ پشتیبان با نسخهٔ فعلی برنامه پشتیبانی نمی‌شود.</string>
+    <string name="settings_error_restore_corrupted">پروندهٔ پشتیبان آسیب‌دیده یا ناقص است.</string>
+    <string name="settings_error_restore_invalid_content">پشتیبان شامل داده‌های نامعتبر یا ناسازگار است.</string>
+    <string name="settings_error_restore_path_traversal">پشتیبان شامل مسیر پروندهٔ ناامن است و رد شد.</string>
+    <string name="settings_error_restore_missing_pdf">یک یا چند پروندهٔ PDF در پشتیبان وجود ندارد.</string>
+    <string name="settings_error_restore_pdf_mismatch">بررسی یکپارچگی یک پروندهٔ PDF ناموفق بود.</string>
+    <string name="settings_error_restore_invalid_pdf">یک پرونده در پشتیبان PDF معتبر نیست.</string>
+    <string name="settings_error_restore_storage">استفاده از فضای ذخیره‌سازی برنامه برای آماده‌سازی بازگردانی ممکن نشد.</string>
+    <string name="settings_error_restore_not_prepared">این نشست بازگردانی منقضی شده است. پروندهٔ پشتیبان را دوباره انتخاب کنید.</string>
+    <string name="settings_error_restore_apply_failed">بازگردانی ناموفق بود و داده‌های فعلی شما حفظ شدند.</string>
+
+    <!-- جستجو و سامان‌دهی -->
+    <string name="search_title">جستجو</string>
+    <string name="search_open_cd">جستجو در کتابخانه</string>
+    <string name="search_placeholder">جستجو در دسته‌ها، سؤال‌ها و پاسخ‌ها</string>
+    <string name="search_in_deck_subtitle">جستجو در %1$s</string>
+    <string name="search_clear_cd">پاک کردن جستجو</string>
+    <string name="search_loading">در حال جستجو…</string>
+    <string name="search_error">جستجو در کتابخانه ممکن نشد.</string>
+    <string name="search_idle_title">همه‌چیز را سریع پیدا کنید</string>
+    <string name="search_idle_message">عنوان دسته‌ها، سؤال‌ها و پاسخ‌ها را در سراسر کتابخانه جستجو کنید.</string>
+    <string name="search_empty_title">نتیجه‌ای پیدا نشد</string>
+    <string name="search_empty_message">واژهٔ دیگری را امتحان کنید یا املا را بررسی کنید.</string>
+    <string name="search_decks_heading">دسته‌ها</string>
+    <string name="search_cards_heading">فلش‌کارت‌ها</string>
+    <string name="search_result_type_deck">دسته</string>
+    <string name="search_result_type_question">تطابق سؤال</string>
+    <string name="search_result_type_answer">تطابق پاسخ</string>
+    <string name="search_result_type_question_answer">تطابق سؤال و پاسخ</string>
+    <plurals name="search_result_count">
+        <item quantity="one">%d نتیجه</item>
+        <item quantity="other">%d نتیجه</item>
+    </plurals>
+    <string name="sort_direction_cd">جهت مرتب‌سازی: %1$s</string>
+    <string name="sort_ascending">صعودی</string>
+    <string name="sort_descending">نزولی</string>
+    <string name="deck_sort_alphabetical">الفبایی</string>
+    <string name="deck_sort_creation_date">تاریخ ساخت</string>
+    <string name="deck_sort_card_count">تعداد کارت‌ها</string>
+    <string name="deck_sort_updated_date">آخرین به‌روزرسانی</string>
+    <string name="card_sort_creation_order">ترتیب ساخت</string>
+    <string name="card_sort_question_alphabetical">سؤال (الف–ی)</string>
+    <string name="card_sort_next_review_date">تاریخ مرور بعدی</string>
+    <string name="filter_all">همه</string>
+    <string name="filter_due">سررسیدشده</string>
+    <string name="filter_upcoming">آینده</string>
+    <string name="filter_no_review_history">بدون تاریخچهٔ مرور</string>
+    <string name="cards_filtered_empty_title">کارتی با این پالایش یافت نشد</string>
+    <string name="cards_filtered_empty_message">پالایش دیگری را امتحان کنید تا کارت‌های بیشتری از این دسته را ببینید.</string>
+    <string name="cards_filtered_empty_action">نمایش همهٔ کارت‌ها</string>
+
+    <!-- تولیدکنندهٔ آفلاین سؤال -->
+</resources>
